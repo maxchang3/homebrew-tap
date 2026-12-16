@@ -8,7 +8,7 @@ cask "quietax" do
   homepage "https://github.com/maxchang3/QuietAX"
 
   depends_on arch: :arm64
-  depends_on macos: :tahoe
+  depends_on macos: :golden_gate
 
   app "QuietAX.app"
 
