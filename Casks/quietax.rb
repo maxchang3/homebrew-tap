@@ -1,6 +1,6 @@
 cask "quietax" do
-  version "0.0.1"
-  sha256 "8418c3abc9c656ebabae217e299d7d007812396ec972679bd0100f18e6555347"
+  version "0.1.0"
+  sha256 "d10f07726cb06308cd1b8f3cd75c5efb2ae01bfa85cf10eac42122ae2ee89850"
 
   url "https://github.com/maxchang3/QuietAX/releases/download/v#{version}/QuietAX-#{version}.dmg"
   name "QuietAX"
