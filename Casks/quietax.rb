@@ -1,8 +1,8 @@
 cask "quietax" do
   version "0.0.1"
-  sha256 "7b997a1142d2e16daa19f0223ae70ef3448684d087259501f8efb8a12a88f8bd"
+  sha256 "8418c3abc9c656ebabae217e299d7d007812396ec972679bd0100f18e6555347"
 
-  url "https://github.com/maxchang3/QuietAX/releases/download/v#{version}/QuietAX-#{version}.zip"
+  url "https://github.com/maxchang3/QuietAX/releases/download/v#{version}/QuietAX-#{version}.dmg"
   name "QuietAX"
   desc "Hide the System & App Protection Override icon in the menu bar"
   homepage "https://github.com/maxchang3/QuietAX"
